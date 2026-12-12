@@ -1,4 +1,3 @@
-
 callsign = input("콜사인 : ")
 takeoff = input("이륙 시각: ")
 landing = input("착륙 시각: ")
@@ -18,5 +17,5 @@ flight_time_h = flight_time // 60
 flight_time_m = flight_time % 60
 flight_time_t = flight_time / 60
 print(f"[{callsign}] {takeoff} 이륙 → {landing} 착륙")
-print(f"flight_time : {flight_time_h}시간 {flight_time_m}분 ({flight_time}분)")
+print(f"비행시간 : {flight_time_h}시간 {flight_time_m}분 ({flight_time}분)")
 print(f"로그북 기록 : {flight_time_t:.1f}hr")
